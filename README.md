@@ -1,3 +1,4 @@
+#LIVE LINK : [https://trading-xqb2r8ryj-sohels-projects-ef12fbd0.vercel.app/]
 # Binance Futures Testnet Trading Bot
 
 A production-quality Python CLI trading bot for the **Binance USDT-M Futures Testnet**.  
